@@ -292,6 +292,9 @@ h2 {
 }
 
 .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
     padding-top: 14px;
     font-size: 12px;
 }
